@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Know The Ball</string>
+    <string name="settings">Podesavanja</string>
+    <string name="logout_text">Odjavi se</string>
+    <string name="welcome_msg">Dobrodosli, %s!</string>
+    <string name="your_club">Tvoj klub:</string>
+    <string name="stats">Statistika</string>
+    <string name="total_score_0_pts">Ukupno poena: 0 pts</string>
+    <string name="daily_quizzes_0">• Dnevni kvizovi: 0</string>
+    <string name="tournament_quizzes_0">• Kvizovi takmicenja: 0</string>
+    <string name="club_quizzes_0">• Kvizovi klubova: 0</string>
+    <string name="quizzes_played_0">Odigrani kvizovi: 0</string>
+    <string name="daily_quizzes_1">• Dnevni kvizovi: 0</string>
+    <string name="tournament_quizzes_1">• Kvizovi takmicenja: 0</string>
+    <string name="club_quizzes_1">• Kvizovi klubova: 0</string>
+    <string name="log_out">Odjavi se</string>
+    <string name="home">Pocetna</string>
+    <string name="ranking">Rang lista</string>
+    <string name="daily">Dnevni</string>
+    <string name="profile">Profil</string>
+    <string name="log_in">Prijavi se</string>
+    <string name="email_or_username">Email ili Korisnicko ime</string>
+    <string name="password">Lozinka</string>
+    <string name="i_don_t_have_an_account">Nemam nalog</string>
+    <string name="sign_up">Registruj se</string>
+    <string name="username">Korisnicko ime</string>
+    <string name="confirm_password">Potvrdi lozinku</string>
+    <string name="pick_a_club">Izaberi klub</string>
+    <string name="i_have_an_account">Imam nalog</string>
+    <string name="club_quiz">Kvizovi klubova</string>
+    <string name="play">Igraj</string>
+    <string name="daily_quiz">Dnevni kviz</string>
+    <string name="play_todays_quiz_00_00_0000">Igraj danasnji kviz 00.00.0000</string>
+    <string name="choose_language">Izaberi jezik</string>
+    <string name="reset_statistics">Resetuj statistiku</string>
+    <string name="tournament_quiz">Kviz takmicenja</string>
+    <string name="pick_a_tournament">Izaberi takmicenje:</string>
+    <string name="world_cup">Svetsko prvenstvo</string>
+    <string name="play_quiz">Igraj kviz</string>
+    <string name="champions_league">Liga Sampiona</string>
+    <string name="premier_league">Premijer liga</string>
+    <string name="euros">Evropsko prvenstvo</string>
+    <string name="play_daily_quizzes">Igraj dnevne kvizove</string>
+    <string name="leaderboard">RANG LISTA</string>
+</resources>

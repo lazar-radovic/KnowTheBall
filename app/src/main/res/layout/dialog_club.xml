@@ -1,0 +1,865 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardBackgroundColor="#06402B"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="8dp"
+    android:layout_margin="8dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvClubTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_toStartOf="@id/btnCloseClubDialog"
+            android:text="@string/club_quiz"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            app:fontFamily="@font/aoboshi_ones"
+            android:layout_marginTop="4dp"/>
+
+        <ImageButton
+            android:id="@+id/btnCloseClubDialog"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentTop="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Close"
+            app:rippleColor="@android:color/transparent"
+            android:src="@android:drawable/ic_menu_close_clear_cancel"
+            app:tint="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/tvClubSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvClubTitle"
+            android:layout_marginTop="12dp"
+            android:text="Pick a club:"
+            android:textColor="#D4AF37"
+            android:textSize="14sp"
+            android:textStyle="italic"
+            app:fontFamily="@font/aoboshi_ones" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="480dp"
+            android:layout_below="@id/tvClubSubtitle"
+            android:layout_marginTop="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingBottom="8dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_marginTop="12dp"
+                    app:cardBackgroundColor="#FF2C2C"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp">
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/imageViewArsenal"
+                            android:layout_width="100dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="-10dp"
+                            android:layout_alignParentStart="true"
+                            android:padding="10dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/grb_arsenal" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:layout_toEndOf="@+id/imageViewArsenal"
+                            android:layout_marginStart="-15dp"
+                            android:text="Arsenal"
+                            android:textColor="#FFFFFF"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            app:fontFamily="@font/aoboshi_ones" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnPlayArsenal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="12dp"
+                            android:backgroundTint="#FFFFFF"
+                            android:text="@string/play"
+                            android:paddingHorizontal="12dp"
+                            android:minHeight="0dp"
+                            android:textColor="#FF2C2C"
+                            app:rippleColor="@android:color/transparent"
+                            app:cornerRadius="6dp"
+                            app:fontFamily="@font/aoboshi_ones" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_marginTop="12dp"
+                    app:cardBackgroundColor="#004D98"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp">
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/cardBackgroundBarca"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/barcabg" />
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="#66000000" />
+
+                        <ImageView
+                            android:id="@+id/imageViewBarca"
+                            android:layout_width="100dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="-10dp"
+                            android:layout_alignParentStart="true"
+                            android:padding="10dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/grb_barca" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:layout_toEndOf="@+id/imageViewBarca"
+                            android:layout_marginStart="-15dp"
+                            android:text="Barcelona"
+                            android:textColor="#FFED02"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            app:fontFamily="@font/aoboshi_ones" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnPlayBarca"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="12dp"
+                            android:backgroundTint="#FFFFFF"
+                            android:text="Play"
+                            android:paddingHorizontal="12dp"
+                            android:minHeight="0dp"
+                            android:textColor="#000000"
+                            app:strokeColor="#FFED02"
+                            app:strokeWidth="1.5dp"
+                            app:cornerRadius="6dp"
+                            app:rippleColor="@android:color/transparent"
+                            app:fontFamily="@font/aoboshi_ones" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_marginTop="12dp"
+                    app:cardBackgroundColor="#DC052D"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp">
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/imageViewBayern"
+                            android:layout_width="100dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="-10dp"
+                            android:layout_alignParentStart="true"
+                            android:padding="10dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/grb_bayern" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:layout_toEndOf="@+id/imageViewBayern"
+                            android:layout_marginStart="-15dp"
+                            android:text="Bayern Munich"
+                            android:textColor="#FFFFFF"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            app:fontFamily="@font/aoboshi_ones" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnPlayBayern"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="12dp"
+                            android:backgroundTint="#FFFFFF"
+                            android:text="Play"
+                            android:paddingHorizontal="12dp"
+                            android:minHeight="0dp"
+                            android:textColor="#DC052D"
+                            app:rippleColor="@android:color/transparent"
+                            app:cornerRadius="6dp"
+                            app:fontFamily="@font/aoboshi_ones" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_marginTop="12dp"
+                    app:cardBackgroundColor="#034694"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp">
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/imageViewChelsea"
+                            android:layout_width="100dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="-10dp"
+                            android:layout_alignParentStart="true"
+                            android:padding="10dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/grb_chelsea" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:layout_toEndOf="@+id/imageViewChelsea"
+                            android:layout_marginStart="-15dp"
+                            android:text="Chelsea"
+                            android:textColor="#FFFFFF"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            app:fontFamily="@font/aoboshi_ones" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnPlayChelsea"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="12dp"
+                            android:backgroundTint="#FFFFFF"
+                            android:text="Play"
+                            android:paddingHorizontal="12dp"
+                            android:minHeight="0dp"
+                            android:textColor="#034694"
+                            app:rippleColor="@android:color/transparent"
+                            app:cornerRadius="6dp"
+                            app:fontFamily="@font/aoboshi_ones" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_marginTop="12dp"
+                    app:cardBackgroundColor="#EB1926"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/imageViewZvezda"
+                            android:layout_width="100dp"
+                            android:layout_height="match_parent"
+                            android:layout_alignParentStart="true"
+                            android:layout_marginStart="-10dp"
+                            android:padding="10dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/grb_zvezda" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:layout_marginStart="-15dp"
+                            android:layout_toEndOf="@+id/imageViewZvezda"
+                            android:text="Crvena Zvezda"
+                            android:textColor="#FFFFFF"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            app:fontFamily="@font/aoboshi_ones" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnPlayZvezda"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="12dp"
+                            android:backgroundTint="#FFFFFF"
+                            android:minHeight="0dp"
+                            android:paddingHorizontal="12dp"
+                            android:text="Play"
+                            android:textColor="#EB1926 "
+                            app:strokeColor="#D4AF37"
+                            app:strokeWidth="1.5dp"
+                            app:cornerRadius="6dp"
+                            app:rippleColor="@android:color/transparent"
+                            app:fontFamily="@font/aoboshi_ones" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_marginTop="12dp"
+                    app:cardBackgroundColor="#034694"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp">
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/cardBackgroundInter"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/interbg" />
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="#66000000" />
+
+                        <ImageView
+                            android:id="@+id/imageViewInter"
+                            android:layout_width="100dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="-10dp"
+                            android:layout_alignParentStart="true"
+                            android:padding="10dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/grb_inter" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:layout_toEndOf="@+id/imageViewInter"
+                            android:layout_marginStart="-15dp"
+                            android:text="Inter"
+                            android:textColor="#FFFFFF"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            app:fontFamily="@font/aoboshi_ones" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnPlayInter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="12dp"
+                            android:backgroundTint="#FFFFFF"
+                            android:text="Play"
+                            android:paddingHorizontal="12dp"
+                            android:minHeight="0dp"
+                            android:textColor="#002FBE"
+                            app:rippleColor="@android:color/transparent"
+                            app:cornerRadius="6dp"
+                            app:fontFamily="@font/aoboshi_ones" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_marginTop="12dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp">
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/imageViewJuve"
+                            android:layout_width="100dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="-10dp"
+                            android:layout_alignParentStart="true"
+                            android:padding="10dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/grb_juve" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:layout_toEndOf="@+id/imageViewJuve"
+                            android:layout_marginStart="-15dp"
+                            android:text="Juventus"
+                            android:textColor="#000000"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            app:fontFamily="@font/aoboshi_ones" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnPlayJuve"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="12dp"
+                            android:backgroundTint="#000000"
+                            android:text="Play"
+                            android:paddingHorizontal="12dp"
+                            android:minHeight="0dp"
+                            android:textColor="#FFFFFF"
+                            app:rippleColor="@android:color/transparent"
+                            app:cornerRadius="6dp"
+                            app:fontFamily="@font/aoboshi_ones" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_marginTop="12dp"
+                    app:cardBackgroundColor="#C8102E"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp">
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/imageViewLiverpool"
+                            android:layout_width="100dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="-10dp"
+                            android:layout_alignParentStart="true"
+                            android:padding="10dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/grb_liverpool" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:layout_toEndOf="@+id/imageViewLiverpool"
+                            android:layout_marginStart="-15dp"
+                            android:text="Liverpool"
+                            android:textColor="#FFFFFF"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            app:fontFamily="@font/aoboshi_ones" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnPlayLiverpool"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="12dp"
+                            android:backgroundTint="#FFFFFF"
+                            android:text="Play"
+                            android:paddingHorizontal="12dp"
+                            android:minHeight="0dp"
+                            android:textColor="#C8102E"
+                            app:rippleColor="@android:color/transparent"
+                            app:cornerRadius="6dp"
+                            app:fontFamily="@font/aoboshi_ones" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_marginTop="12dp"
+                    app:cardBackgroundColor="#6CABDD"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp">
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/imageViewCity"
+                            android:layout_width="100dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="-10dp"
+                            android:layout_alignParentStart="true"
+                            android:padding="10dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/grb_city" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:layout_toEndOf="@+id/imageViewCity"
+                            android:layout_marginStart="-15dp"
+                            android:text="Manchester City"
+                            android:textColor="#FFFFFF"
+                            android:textSize="17sp"
+                            android:textStyle="bold"
+                            app:fontFamily="@font/aoboshi_ones" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnPlayCity"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="12dp"
+                            android:backgroundTint="#FFFFFF"
+                            android:text="Play"
+                            android:paddingHorizontal="12dp"
+                            android:minHeight="0dp"
+                            android:textColor="#6CABDD"
+                            app:rippleColor="@android:color/transparent"
+                            app:cornerRadius="6dp"
+                            app:fontFamily="@font/aoboshi_ones" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_marginTop="12dp"
+                    app:cardBackgroundColor="#DA291C"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp">
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/imageViewUnited"
+                            android:layout_width="100dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="-10dp"
+                            android:layout_alignParentStart="true"
+                            android:padding="10dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/grb_united" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:layout_toEndOf="@+id/imageViewUnited"
+                            android:layout_marginStart="-15dp"
+                            android:text="Manchester United"
+                            android:textColor="#FFFFFF"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            app:fontFamily="@font/aoboshi_ones" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnPlayUnited"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="12dp"
+                            android:backgroundTint="#FFFFFF"
+                            android:text="Play"
+                            android:paddingHorizontal="12dp"
+                            android:minHeight="0dp"
+                            android:textColor="#DA291C"
+                            app:rippleColor="@android:color/transparent"
+                            app:cornerRadius="6dp"
+                            app:fontFamily="@font/aoboshi_ones" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_marginTop="12dp"
+                    app:cardBackgroundColor="#034694"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp">
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/cardBackgroundMilan"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/milanbg" />
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="#66000000" />
+
+                        <ImageView
+                            android:id="@+id/imageViewMilan"
+                            android:layout_width="100dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="-10dp"
+                            android:layout_alignParentStart="true"
+                            android:padding="10dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/grb_milan" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:layout_toEndOf="@+id/imageViewMilan"
+                            android:layout_marginStart="-15dp"
+                            android:text="Milan"
+                            android:textColor="#FFFFFF"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            app:fontFamily="@font/aoboshi_ones" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnPlayMilan"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="12dp"
+                            android:backgroundTint="#FFFFFF"
+                            android:text="Play"
+                            android:paddingHorizontal="12dp"
+                            android:minHeight="0dp"
+                            android:textColor="#000000"
+                            app:rippleColor="@android:color/transparent"
+                            app:cornerRadius="6dp"
+                            app:fontFamily="@font/aoboshi_ones" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_marginTop="12dp"
+                    app:cardBackgroundColor="#000000"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp">
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/imageViewPartizan"
+                            android:layout_width="100dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="-10dp"
+                            android:layout_alignParentStart="true"
+                            android:padding="10dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/grb_partizan" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:layout_toEndOf="@+id/imageViewPartizan"
+                            android:layout_marginStart="-15dp"
+                            android:text="Partizan"
+                            android:textColor="#FFFFFF"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            app:fontFamily="@font/aoboshi_ones" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnPlayPartizan"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="12dp"
+                            android:backgroundTint="#FFFFFF"
+                            android:text="Play"
+                            android:paddingHorizontal="12dp"
+                            android:minHeight="0dp"
+                            android:textColor="#000000"
+                            app:strokeColor="#D4AF37"
+                            app:strokeWidth="1.5dp"
+                            app:cornerRadius="6dp"
+                            app:rippleColor="@android:color/transparent"
+                            app:fontFamily="@font/aoboshi_ones" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_marginTop="12dp"
+                    app:cardBackgroundColor="#004170"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp">
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/imageViewPsg"
+                            android:layout_width="100dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="-10dp"
+                            android:layout_alignParentStart="true"
+                            android:padding="10dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/grb_psg" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:layout_toEndOf="@+id/imageViewPsg"
+                            android:layout_marginStart="-15dp"
+                            android:text="Paris Saint-Germain"
+                            android:textColor="#FFFFFF"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            app:fontFamily="@font/aoboshi_ones" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnPlayPsg"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="12dp"
+                            android:backgroundTint="#FFFFFF"
+                            android:text="Play"
+                            android:paddingHorizontal="12dp"
+                            android:minHeight="0dp"
+                            android:textColor="#004170"
+                            app:rippleColor="@android:color/transparent"
+                            app:cornerRadius="6dp"
+                            app:fontFamily="@font/aoboshi_ones" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_marginTop="12dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp">
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/imageViewReal"
+                            android:layout_width="100dp"
+                            android:layout_height="match_parent"
+                            android:layout_alignParentStart="true"
+                            android:layout_marginStart="-10dp"
+                            android:padding="10dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/grb_real" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:layout_marginStart="-15dp"
+                            android:layout_toEndOf="@+id/imageViewReal"
+                            android:text="Real Madrid"
+                            android:textColor="#D4AF37"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            app:fontFamily="@font/aoboshi_ones" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnPlayReal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="12dp"
+                            android:backgroundTint="#FFFFFF"
+                            android:text="Play"
+                            android:paddingHorizontal="12dp"
+                            android:minHeight="0dp"
+                            android:textColor="#06402B"
+                            app:strokeColor="#D4AF37"
+                            app:strokeWidth="1.5dp"
+                            app:cornerRadius="6dp"
+                            app:rippleColor="@android:color/transparent"
+                            app:fontFamily="@font/aoboshi_ones" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_marginTop="12dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp">
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/imageViewSpurs"
+                            android:layout_width="100dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="-10dp"
+                            android:layout_alignParentStart="true"
+                            android:padding="10dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/grb_spurs" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:layout_toEndOf="@+id/imageViewSpurs"
+                            android:layout_marginStart="-15dp"
+                            android:text="Tottenham Hotspur"
+                            android:textColor="#132257"
+                            android:textSize="17sp"
+                            android:textStyle="bold"
+                            app:fontFamily="@font/aoboshi_ones" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnPlaySpurs"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="12dp"
+                            android:backgroundTint="#132257"
+                            android:text="Play"
+                            android:paddingHorizontal="12dp"
+                            android:minHeight="0dp"
+                            android:textColor="#FFFFFF"
+                            app:rippleColor="@android:color/transparent"
+                            app:cornerRadius="6dp"
+                            app:fontFamily="@font/aoboshi_ones" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+            </LinearLayout>
+        </ScrollView>
+
+    </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>
